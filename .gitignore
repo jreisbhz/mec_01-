@@ -1,0 +1,30 @@
+# Delphi-specific
+*.dcu
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.dcp
+*.so
+*.apk
+*.drc
+*.map
+*.dres
+*.rsm
+*.tds
+*.dsk
+*.identcache
+*.local
+*.stat
+*.tvsconfig
+*.skincfg
+
+# Folders
+__history/
+__recovery/
+Win32/
+Win64/
+
+# Backup files
+*.bak
+*.~*
